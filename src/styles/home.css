@@ -1,0 +1,12 @@
+.home-page { padding-top: 54px; padding-bottom: 88px; }
+.home-heading { margin: 0 0 40px; text-align: center; }
+.home-heading .eyebrow { color: #64748b; }
+.home-heading h1 { margin: 12px 0 8px; color: #172033; font-size: clamp(32px, 4vw, 42px); font-weight: 700; letter-spacing: -.04em; }
+.home-heading p { margin: 0; color: #667085; font-size: 14px; }
+.home-section-link { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
+.home-section-link .eyebrow { letter-spacing: .1em; }
+.home-section-link .text-link { color: var(--olive); }
+.empty-products { display: flex; flex-direction: column; align-items: center; padding: 66px 20px; border: 1px dashed #d6dce7; border-radius: 12px; background: #fff; text-align: center; }
+.empty-products-icon { width: 48px; height: 48px; display: grid; place-items: center; border-radius: 50%; color: #2856b8; background: #edf3ff; transform: rotate(-45deg); }
+.empty-products h2 { margin: 17px 0 7px; color: #172033; font-size: 20px; }
+.empty-products p { max-width: 390px; margin: 0; color: #667085; font-size: 13px; line-height: 1.65; }
